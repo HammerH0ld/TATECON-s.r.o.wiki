@@ -52,6 +52,7 @@ Na novou větev se přepnete pomocí `git checkout nova_vetev`
 ![image](https://user-images.githubusercontent.com/83949689/200403098-52a009bb-0ff0-4e96-9d4f-82ee5bac1c52.png)
 
 Jakmile budete mít s prací hotovo, otevřte si speciální okénko s Gitem a nahoře budete mít velké tlačítko Commit. Nahoru prosím napište komentář, co jste dělali -> Například "small css changes","main page html fixing","adding new page - Contact". Stačí krátce a zkuste to prosím anglicky.
+
 ![image](https://user-images.githubusercontent.com/83949689/200403650-57cf145d-497e-4958-8c18-c3d1a3cdc1db.png)
 
 Poté klikněte na vedle tlatíčka Commit na malou šipku, vyberte "Commit and push" a poté klikněte. Během pár sekund by měl github zaregistrovat váš commit a už zbývá jen merge request.
